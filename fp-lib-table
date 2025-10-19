@@ -1,0 +1,8 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Charleslabs_Parts")(type "KiCad")(uri "D:/PCB/kiCad_lib/kicad_parts/Charleslabs_Parts.pretty")(options "")(descr ""))
+  (lib (name "lib")(type "KiCad")(uri "D:/hoc_tap_3/NCKH_UAV/imu_test/lib")(options "")(descr ""))
+  (lib (name "SN74LS06N")(type "KiCad")(uri "${KIPRJMOD}/lib/SN74LS06N")(options "")(descr ""))
+  (lib (name "GPS")(type "KiCad")(uri "${KIPRJMOD}/lib/GPS.pretty")(options "")(descr ""))
+  (lib (name "blackPill")(type "KiCad")(uri "${KIPRJMOD}/lib/blackPill")(options "")(descr ""))
+)
